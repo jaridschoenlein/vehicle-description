@@ -12,7 +12,7 @@ export async function POST(req: Request) {
     const prompt = `Write a clear, professional description of a ${year} ${make} ${vehiclemodel}, highlighting its key features and appeal.`;
 
   const response = await ai.models.generateContent({
-    model: "gemini-2.0-flash",
+    model: "gemini-2.5-flash-lite",
     contents: prompt,
   });
 
